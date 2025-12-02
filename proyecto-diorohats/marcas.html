@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marcas - DI'OROHATS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <a href="index.html" aria-label="Ir a la página de inicio de DIOROHATS"
+          >DI'OROHATS</a
+        >
+      </div>
+
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-controls="main-navigation"
+      />
+      <label
+        for="menu-toggle"
+        class="menu-icon"
+        aria-label="Abrir menú principal"
+        >☰</label
+      >
+
+      <nav
+        class="nav-menu"
+        id="main-navigation"
+        aria-label="Navegación principal"
+      >
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="marcas.html" class="active">Marcas</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+      <a
+        href="carrito.html"
+        aria-label="Carrito de compras"
+        style="
+          color: var(--color-gris-claro);
+          font-size: 1.5rem;
+          margin-left: 20px;
+          z-index: 1001;
+        "
+        title="Carrito de compras"
+      >
+        🛒
+      </a>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="marcas-title">
+        <h1
+          id="marcas-title"
+          style="color: var(--color-blanco); margin-bottom: 2rem"
+        >
+          Nuestras Marcas Exclusivas
+        </h1>
+
+        <p
+          style="
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            color: var(--color-gris-claro);
+          "
+        >
+          En DI'OROHATS, solo curamos y ofrecemos gorras que representan el más
+          alto nivel de **exclusividad y moda urbana**. Descubre a continuación
+          las marcas aliadas que definen la **actitud** y la calidad de nuestra
+          tienda.
+        </p>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <h3 style="color: var(--color-amarillo); margin-top: 0">
+              Marca de Lujo
+            </h3>
+
+            <div class="brand-card-img">
+              <img
+                src="img/marcas/ChatGPT Image 28 oct 2025, 01_12_55 a.m..png"
+                alt="Logo Marca de Lujo"
+              />
+            </div>
+
+            <p
+              style="
+                color: var(--color-gris-claro);
+                font-size: 0.9rem;
+                margin-top: 10px;
+              "
+            >
+              Diseños con detalles únicos y materiales *premium*, ideales para
+              el cliente que busca la máxima distinción y un toque de
+              exclusividad.
+            </p>
+
+            <a
+              href="catalogo.html?filtro=lujo"
+              class="btn-primary"
+              style="margin-top: 20px"
+            >
+              Ver Gorras
+            </a>
+          </article>
+
+          <article class="product-card">
+            <h3 style="color: var(--color-amarillo); margin-top: 0">
+              Marca Urbana
+            </h3>
+
+            <div class="brand-card-img">
+              <img
+                src="img/marcas/ChatGPT Image 28 oct 2025, 01_07_02 a.m..png"
+                alt="Logo Marca Urbana"
+              />
+            </div>
+
+            <p
+              style="
+                color: var(--color-gris-claro);
+                font-size: 0.9rem;
+                margin-top: 10px;
+              "
+            >
+              Modelos audaces y de vanguardia que capturan la esencia del
+              *street style*. Perfectas para expresar una identidad moderna y
+              sin límites.
+            </p>
+
+            <a
+              href="catalogo.html?filtro=urbana"
+              class="btn-primary"
+              style="margin-top: 20px"
+            >
+              Ver Gorras
+            </a>
+          </article>
+
+          <article class="product-card">
+            <h3 style="color: var(--color-amarillo); margin-top: 0">
+              Marca Deportiva
+            </h3>
+
+            <div class="brand-card-img">
+              <img
+                src="img/marcas/ChatGPT Image 28 oct 2025, 01_32_35 a.m..png"
+                alt="Logo Marca Deportiva"
+              />
+            </div>
+
+            <p
+              style="
+                color: var(--color-gris-claro);
+                font-size: 0.9rem;
+                margin-top: 10px;
+              "
+            >
+              Gorras diseñadas para el rendimiento y la comodidad. Integran
+              tecnología y un estilo impecable, ideales para la vida activa.
+            </p>
+
+            <a
+              href="catalogo.html?filtro=deportiva"
+              class="btn-primary"
+              style="margin-top: 20px"
+            >
+              Ver Gorras
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        &copy; 2025 DI'OROHATS. Todos los derechos reservados. |
+        <a href="#" style="color: var(--color-gris-claro)"
+          >Aviso de Privacidad</a
+        >
+      </p>
+    </footer>
+    <a
+      href="https://api.whatsapp.com/send?phone=528136304194&text=Hola%2C%20estoy%20interesado%20en%20sus%20gorras%20DI%27OROHATS."
+      class="whatsapp-float"
+      target="_blank"
+      aria-label="Contactar a DI'OROHATS por WhatsApp"
+      rel="noopener noreferrer"
+      title="Mensaje vía WhatsApp"
+    >
+      💬
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>

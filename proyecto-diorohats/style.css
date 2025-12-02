@@ -1,0 +1,373 @@
+/*
+|--------------------------------------------------------------------------
+| 1. CONFIGURACIÓN GLOBAL Y ACCESIBILIDAD
+|--------------------------------------------------------------------------
+*/
+:root {
+    /* Paleta de Colores de DI'OROHATS */
+    --color-negro: #000000;
+    --color-gris-oscuro: #333333;
+    --color-gris-claro: #E5E7EB;
+    --color-amarillo: #FACC15;
+    --color-blanco: #FFFFFF;
+
+    /* Tipografía */
+    --font-inter: 'Inter', sans-serif;
+}
+
+/* Aplicación de Inter como tipografía principal */
+html, body {
+    height: 100%; /* Necesario para el sticky footer */
+}
+
+body {
+    font-family: var(--font-inter);
+    color: var(--color-gris-claro);
+    background-color: var(--color-negro);
+    line-height: 1.6; /* Mejora la legibilidad (accesibilidad) */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Necesario para el sticky footer */
+    flex-direction: column; /* Necesario para el sticky footer */
+}
+
+/*
+|--------------------------------------------------------------------------
+| 2. ENCABEZADO Y NAVEGACIÓN (ACCESIBILIDAD/USABILIDAD)
+|--------------------------------------------------------------------------
+*/
+.header {
+    background-color: var(--color-negro);
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--color-amarillo); /* Acento visual */
+}
+
+.logo a {
+    /* Logo de Texto Estilizado */
+    color: var(--color-amarillo); /* Color de acento */
+    font-size: 2rem; /* Tamaño grande para destacar */
+    font-weight: 700; 
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex; /* Muestra los enlaces en línea en desktop */
+    align-items: center;
+}
+
+.nav-menu a {
+    color: var(--color-gris-claro);
+    text-decoration: none;
+    margin-left: 2rem;
+    padding: 0.5rem 0;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--color-amarillo);
+    border-bottom: 2px solid var(--color-amarillo);
+}
+
+/* Hamburguesa y Toggle */
+.menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none; /* Oculto por defecto en desktop */
+    font-size: 2rem;
+    color: var(--color-amarillo);
+    cursor: pointer;
+    z-index: 1001; 
+}
+
+
+/*
+|--------------------------------------------------------------------------
+| 3. COMPONENTES: BOTONES Y ACENTO
+|--------------------------------------------------------------------------
+*/
+.btn-primary {
+    background-color: var(--color-amarillo);
+    color: var(--color-negro); /* Alto contraste */
+    padding: 1rem 1.2rem; 
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #e6b800;
+}
+
+/* FIX: Ajuste para que el botón "Añadir al carrito" ocupe todo el ancho de su contenedor */
+.product-card .btn-primary {
+    display: block; 
+    width: 100%; 
+    box-sizing: border-box; 
+    text-align: center;
+}
+
+/*
+|--------------------------------------------------------------------------
+| 4. DISEÑO DE SECCIONES GENERALES
+|--------------------------------------------------------------------------
+*/
+main {
+    flex-grow: 1; 
+}
+
+.section {
+    padding: 4rem 5%;
+    /* FIX: Centramos el texto de la sección hero para todas las vistas */
+    text-align: center; 
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), var(--color-negro);
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* FIX: Aseguramos que el contenido dentro del hero se centre */
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: var(--color-blanco);
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--color-gris-claro);
+    margin-bottom: 2rem;
+}
+
+/* Estilos de las tarjetas de producto */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, min-content)); 
+    gap: 30px;
+    margin-top: 3rem;
+    text-align: left;
+    justify-content: start; 
+}
+
+.product-card {
+    background-color: var(--color-gris-oscuro);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+/* Estilo de imagen estándar */
+.product-card img {
+    width: 100%;
+    height: 200px; 
+    background-color: var(--color-gris-claro); 
+    display: block;
+    margin-bottom: 15px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Estilo de imagen de marca (misma altura y tamaño) */
+.brand-card-img {
+    width: 100%;
+    height: 200px;
+    background-color: var(--color-gris-claro); 
+    display: block;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    overflow: hidden; 
+}
+
+.brand-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center;
+    background-color: transparent; 
+}
+
+.product-card h3 {
+    color: var(--color-blanco);
+    margin: 0 0 5px 0;
+}
+
+.product-card p {
+    color: var(--color-amarillo);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| 5. CONTACTO Y FORMULARIOS (SEGURIDAD Y ACCESIBILIDAD)
+|--------------------------------------------------------------------------
+*/
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--color-gris-oscuro);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.contact-form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 0.5rem;
+    color: var(--color-blanco);
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 1rem;
+    border: 1px solid var(--color-negro);
+    background-color: var(--color-gris-claro);
+    color: var(--color-negro);
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/*
+|--------------------------------------------------------------------------
+| 6. PIE DE PÁGINA (FOOTER)
+|--------------------------------------------------------------------------
+*/
+.footer {
+    background-color: var(--color-gris-oscuro);
+    color: var(--color-gris-claro);
+    text-align: center;
+    padding: 2rem 5%;
+    border-top: 1px solid var(--color-negro);
+    margin-top: auto; 
+}
+
+/*
+|--------------------------------------------------------------------------
+| 8. BOTÓN FLOTANTE DE WHATSAPP
+|--------------------------------------------------------------------------
+*/
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 1000;
+    transition: background-color 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.whatsapp-float:hover {
+    background-color: #128c7e;
+}
+
+/*
+|--------------------------------------------------------------------------
+| 7. MEDIA QUERIES (RESPONSIVIDAD) - FINAL
+|--------------------------------------------------------------------------
+*/
+@media (max-width: 768px) {
+    
+    /* ENCABEZADO: Logo a la izquierda, Controles a la derecha */
+    .header {
+        /* FIX: Asegura que el logo y los controles estén en la misma línea */
+        flex-direction: row; 
+        justify-content: space-between; 
+        align-items: center; 
+        padding: 1rem 5%;
+    }
+    
+    /* Alineación de los controles (hamburguesa y carrito) a la derecha */
+    .header .menu-icon, 
+    .header a[aria-label="Carrito de compras"] {
+        margin-left: 15px; 
+    }
+    
+    /* OCULTAR MENÚ TRADICIONAL Y MOSTRAR HAMBURGUESA */
+    .nav-menu {
+        position: fixed; /* FIX: Cambiado a fixed para que se muestre sobre todo el contenido */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--color-negro);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transform: translateX(100%); 
+        transition: transform 0.3s ease-in-out;
+        z-index: 999; /* Debajo de los íconos del header, pero sobre el contenido */
+    }
+
+    .nav-menu a {
+        font-size: 1.5rem;
+        padding: 1rem 0;
+        margin: 10px 0;
+        border-bottom: none;
+    }
+    
+    .menu-icon {
+        display: block; 
+    }
+
+    /* Lógica CSS Pura: Cuando el checkbox está marcado, mueve el menú a la vista */
+    .menu-toggle:checked ~ .nav-menu {
+        transform: translateX(0);
+    }
+    
+    .section {
+        padding: 2rem 5%;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr; 
+    }
+    
+    /* Ajuste en Catálogo para que el filtro no domine */
+    .section > div:first-child { 
+        flex-direction: column;
+    }
+    
+    aside {
+        width: 100% !important; 
+        margin-bottom: 30px;
+    }
+
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 24px;
+    }
+}

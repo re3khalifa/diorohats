@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito de Compras - DI'OROHATS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="carrito-page">
+    <header class="header">
+      <div class="logo">
+        <a href="index.html" aria-label="Ir a la página de inicio de DIOROHATS"
+          >DI'OROHATS</a
+        >
+      </div>
+
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-controls="main-navigation"
+      />
+      <label
+        for="menu-toggle"
+        class="menu-icon"
+        aria-label="Abrir menú principal"
+        >☰</label
+      >
+
+      <nav
+        class="nav-menu"
+        id="main-navigation"
+        aria-label="Navegación principal"
+      >
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="marcas.html">Marcas</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+      <a
+        href="carrito.html"
+        aria-label="Carrito de compras"
+        style="
+          color: var(--color-gris-claro);
+          font-size: 1.5rem;
+          margin-left: 20px;
+          z-index: 1001;
+        "
+        title="Carrito de compras"
+      >
+        🛒
+      </a>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="carrito-title">
+        <h1
+          id="carrito-title"
+          style="color: var(--color-blanco); margin-bottom: 2rem"
+        >
+          Tu Carrito de Compras
+        </h1>
+
+        <div
+          id="cart-items-container"
+          class="products-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(400px, 1fr))"
+        ></div>
+
+        <div
+          style="
+            max-width: 500px;
+            margin: 4rem auto 0;
+            background-color: var(--color-gris-oscuro);
+            padding: 25px;
+            border-radius: 8px;
+            text-align: right;
+          "
+        >
+          <p style="font-size: 1.5rem; color: var(--color-blanco)">
+            Total a Pagar:
+          </p>
+          <p
+            id="cart-total"
+            style="
+              font-size: 2rem;
+              color: var(--color-amarillo);
+              font-weight: bold;
+            "
+          >
+            $ 0.00
+          </p>
+
+          <button
+            onclick="simulateCheckout()"
+            class="btn-primary"
+            style="width: 100%; margin-top: 20px"
+          >
+            Simular Pago y Finalizar Compra
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        &copy; 2025 DI'OROHATS. Todos los derechos reservados. |
+        <a href="#" style="color: var(--color-gris-claro)"
+          >Aviso de Privacidad</a
+        >
+      </p>
+    </footer>
+    <a
+      href="https://api.whatsapp.com/send?phone=528136304194&text=Hola%2C%20estoy%20interesado%20en%20sus%20gorras%20DI%27OROHATS."
+      class="whatsapp-float"
+      target="_blank"
+      aria-label="Contactar a DI'OROHATS por WhatsApp"
+      rel="noopener noreferrer"
+      title="Mensaje vía WhatsApp"
+    >
+      💬
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo - DI'OROHATS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="catalogo-page">
+    <header class="header">
+      <div class="logo">
+        <a href="index.html" aria-label="Ir a la página de inicio de DIOROHATS"
+          >DI'OROHATS</a
+        >
+      </div>
+
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-controls="main-navigation"
+      />
+      <label
+        for="menu-toggle"
+        class="menu-icon"
+        aria-label="Abrir menú principal"
+        >☰</label
+      >
+
+      <nav
+        class="nav-menu"
+        id="main-navigation"
+        aria-label="Navegación principal"
+      >
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html" class="active">Catálogo</a>
+        <a href="marcas.html">Marcas</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+      <a
+        href="carrito.html"
+        aria-label="Carrito de compras"
+        style="
+          color: var(--color-gris-claro);
+          font-size: 1.5rem;
+          margin-left: 20px;
+          z-index: 1001;
+        "
+        title="Carrito de compras"
+      >
+        🛒
+      </a>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="catalogo-title">
+        <h1
+          id="catalogo-title"
+          style="color: var(--color-blanco); margin-bottom: 2rem"
+        >
+          Catálogo Completo
+        </h1>
+
+        <div style="display: flex; gap: 30px; text-align: left">
+          <aside
+            style="
+              width: 25%;
+              min-width: 200px;
+              background-color: var(--color-gris-oscuro);
+              padding: 20px;
+              border-radius: 8px;
+            "
+          >
+            <h3 style="color: var(--color-blanco)">Filtrar por marca</h3>
+            <div style="margin-top: 15px">
+              <input type="checkbox" id="marca1" /><label
+                for="marca1"
+                style="color: var(--color-gris-claro)"
+              >
+                DI'ORO HATS</label
+              ><br />
+              <input type="checkbox" id="marca2" /><label
+                for="marca2"
+                style="color: var(--color-gris-claro)"
+              >
+                THE BARBAS HATS</label
+              ><br />
+              <input type="checkbox" id="marca3" /><label
+                for="marca3"
+                style="color: var(--color-gris-claro)"
+              >
+                DANDY HATS</label
+              ><br />
+            </div>
+          </aside>
+
+          <div style="width: 75%">
+            <div class="products-grid">
+              <article class="product-card" data-brand="DI'ORO HATS">
+                <img
+                  src="img/ChatGPT Image 28 oct 2025, 12_24_42 a.m..png"
+                  alt="Gorras modernas y de moda."
+                />
+                <h3>GORRA DI'ORO HATS</h3>
+                <p>$ 3,500.00</p>
+                <a href="#" class="btn-primary btn-add-to-cart"
+                  >Añadir al carrito</a
+                >
+              </article>
+
+              <article class="product-card" data-brand="DANDY HATS">
+                <img
+                  src="img/dandy-hats/image1.png"
+                  alt="Gorras modernas y de moda."
+                />
+                <h3>GORRA DANDY HATS "VENENO" 1/100 (PREVENTA)</h3>
+                <p>$ 6,000.00</p>
+                <a href="#" class="btn-primary btn-add-to-cart"
+                  >Añadir al carrito</a
+                >
+              </article>
+
+              <article class="product-card" data-brand="DANDY HATS">
+                <img
+                  src="img/dandy-hats/image.png"
+                  alt="Gorras modernas y de moda."
+                />
+                <h3>GORRA DANDY HATS x CANELO "UNDISPUTED"</h3>
+                <p>$ 4,000.00</p>
+                <a href="#" class="btn-primary btn-add-to-cart"
+                  >Añadir al carrito</a
+                >
+              </article>
+
+              <article class="product-card" data-brand="THE BARBAS HATS">
+                <img
+                  src="img/thebarbas/image.png"
+                  alt="Gorras modernas y de moda."
+                />
+                <h3>Gorra Barbas Hats "B-Cross" (PREVENTA)</h3>
+                <p>$ 4,500.00</p>
+                <a href="#" class="btn-primary btn-add-to-cart"
+                  >Añadir al carrito</a
+                >
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        &copy; 2025 DI'OROHATS. Todos los derechos reservados. |
+        <a href="#" style="color: var(--color-gris-claro)"
+          >Aviso de Privacidad</a
+        >
+      </p>
+    </footer>
+    <a
+      href="https://api.whatsapp.com/send?phone=528136304194&text=Hola%2C%20estoy%20interesado%20en%20sus%20gorras%20DI%27OROHATS."
+      class="whatsapp-float"
+      target="_blank"
+      aria-label="Contactar a DI'OROHATS por WhatsApp"
+      rel="noopener noreferrer"
+      title="Mensaje vía WhatsApp"
+    >
+      💬
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
